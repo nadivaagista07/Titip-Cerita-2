@@ -1,0 +1,6 @@
+{
+  "name": "TitipCerita",
+  "description": "Ruang kecil untuk cerita besar. Teman sebaya untuk didengar tanpa dihakimi, ngobrol santai, dan fokus belajar bareng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

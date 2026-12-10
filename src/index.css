@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --tc-ink: #172030;
+    --tc-muted: #525E70;
+    --tc-subtle: #6E7B8F;
+    --tc-periwinkle: #8FA3E8;
+    --tc-periwinkle-hover: #7D93E0;
+    --tc-periwinkle-soft: #DCE3FA;
+    --tc-mint-bg: #ECF7F1;
+    --tc-lavender-bg: #E9EDFD;
+    --tc-card: #FFFFFF;
+    --tc-sage-box: #DCEAE3;
+    --tc-peach-box: #F5E5E2;
+    --tc-coral-cta: #FAD4C8;
+  }
+
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #172030;
+    background: linear-gradient(180deg, #EBF6EF 0%, #F3F5FC 48%, #E7ECFD 100%);
+    min-height: 100%;
+  }
+}
+
+.tc-canvas-bg {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(202, 228, 215, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(143, 163, 232, 0.22) 0%, transparent 50%),
+    linear-gradient(180deg, #ECF7F0 0%, #F3F5FC 50%, #E8EDFD 100%);
+}
+
+.tc-card-shadow {
+  box-shadow:
+    0 4px 18px rgba(23, 32, 48, 0.045),
+    0 1px 2px rgba(23, 32, 48, 0.03);
+}
+
+.tc-btn-primary {
+  background: linear-gradient(180deg, #98ACEE 0%, #899EE6 100%);
+  box-shadow: 0 6px 18px rgba(143, 163, 232, 0.34);
+}
+
+.tc-btn-primary:hover {
+  background: linear-gradient(180deg, #8DA3EA 0%, #7B91E0 100%);
+}
+
+.tc-nav-shadow {
+  box-shadow:
+    0 10px 30px rgba(23, 32, 48, 0.09),
+    0 2px 6px rgba(23, 32, 48, 0.04);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
