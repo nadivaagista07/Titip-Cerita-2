@@ -17,8 +17,8 @@ import { Buddy, ScreenName, ServiceType, UserProfile } from '../types';
 import {
   MascotAvatar,
   MintMascot,
+  SapaSebayaLogoMark,
   TestimonialAvatar,
-  TitipCeritaLogoMark,
   VerifiedBadge,
 } from '../components/Mascots';
 
@@ -50,9 +50,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {/* Top Bar */}
       <header className="flex items-center justify-between px-5 pt-5 pb-2">
         <div className="flex items-center gap-2">
-          <TitipCeritaLogoMark className="w-7 h-7" />
+          <SapaSebayaLogoMark className="w-7 h-7" />
           <span className="text-[21px] font-extrabold text-[#172030] tracking-[-0.03em]">
-            TitipCerita
+            SapaSebaya
           </span>
         </div>
         <button

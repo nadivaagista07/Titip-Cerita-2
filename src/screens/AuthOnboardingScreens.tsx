@@ -16,7 +16,7 @@ import {
 import { ALL_INTERESTS, calculateAgeFromIso, formatIndonesianDate } from '../data/seedData';
 import { ServiceType, UserProfile } from '../types';
 import { TopHeader } from '../components/LayoutChrome';
-import { GoogleLogo, MintMascot, PurpleMascot, TitipCeritaLogoMark } from '../components/Mascots';
+import { GoogleLogo, MintMascot, PurpleMascot, SapaSebayaLogoMark } from '../components/Mascots';
 
 /* -------------------------------------------------------------------------- */
 /* 1. SPLASH SCREEN                                                           */
@@ -59,16 +59,16 @@ export const SplashScreen: React.FC<{ onDone: () => void }> = ({ onDone }) => {
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') onDone();
       }}
-      aria-label="Ketuk untuk masuk ke TitipCerita"
+      aria-label="Ketuk untuk masuk ke SapaSebaya"
       className="min-h-screen tc-canvas-bg flex flex-col items-center justify-between px-6 py-12 cursor-pointer select-none"
     >
       {/* Top Logo Section */}
       <div className="flex flex-col items-center pt-4">
         <div className="w-16 h-16 rounded-[20px] bg-white tc-card-shadow flex items-center justify-center mb-4 ring-1 ring-[#172030]/[0.04]">
-          <TitipCeritaLogoMark className="w-10 h-10" />
+          <SapaSebayaLogoMark className="w-10 h-10" />
         </div>
         <h1 className="text-[36px] font-extrabold text-[#111827] tracking-[-0.03em] leading-tight">
-          TitipCerita
+          SapaSebaya
         </h1>
         <p className="text-[17px] font-medium text-[#2A3446] mt-2">Lagi butuh teman?</p>
       </div>
@@ -179,9 +179,9 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
     <div className="min-h-screen tc-canvas-bg flex flex-col items-center px-5 pt-7 pb-8">
       {/* Brand Title */}
       <div className="flex items-center gap-2.5 mb-3">
-        <TitipCeritaLogoMark className="w-8 h-8" />
+        <SapaSebayaLogoMark className="w-8 h-8" />
         <span className="text-[28px] font-extrabold text-[#111827] tracking-[-0.03em]">
-          TitipCerita
+          SapaSebaya
         </span>
       </div>
 
@@ -520,7 +520,7 @@ export const RegisterScreen: React.FC<RegisterScreenProps> = ({
               {agreed && <Check className="w-3 h-3" strokeWidth={2.5} />}
             </span>
             <span className="text-[12px] text-[#3B4659] leading-snug">
-              Saya menyetujui Syarat &amp; Kebijakan Privasi TitipCerita.
+              Saya menyetujui Syarat &amp; Kebijakan Privasi SapaSebaya.
             </span>
           </button>
 
@@ -636,7 +636,7 @@ export const OnboardingAgeScreen: React.FC<{
                 Kamu berusia {age} tahun
               </p>
               <p className="text-[12.5px] text-[#3B4659] mt-1 leading-relaxed">
-                Saat ini TitipCerita tersedia untuk usia 13 tahun ke atas dengan pendampingan wali.
+                Saat ini SapaSebaya tersedia untuk usia 13 tahun ke atas dengan pendampingan wali.
               </p>
             </div>
           </div>

@@ -39,7 +39,7 @@ import { SessionRoomScreen } from './screens/SessionRoomScreens';
 import { RatingReviewSheet, SesiSayaScreen } from './screens/SesiSayaScreen';
 import { ProfessionalHelpScreen, ProfilScreen } from './screens/ProfilHelpScreens';
 
-const STORAGE_KEY = 'titipcerita_app_state_v1';
+const STORAGE_KEY = 'sapasebaya_app_state_v1';
 
 const BUDDY_REPLIES: Record<ServiceType, string[]> = {
   Chat: [

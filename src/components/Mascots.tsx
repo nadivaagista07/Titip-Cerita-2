@@ -6,7 +6,7 @@ interface MascotProps {
   withShadow?: boolean;
 }
 
-export const TitipCeritaLogoMark: React.FC<{ className?: string }> = ({
+export const SapaSebayaLogoMark: React.FC<{ className?: string }> = ({
   className = 'w-8 h-8',
 }) => (
   <svg
@@ -284,7 +284,7 @@ export const GoogleLogo: React.FC<{ className?: string }> = ({ className = 'w-5 
 );
 
 export const QRCodeGraphic: React.FC<{ className?: string }> = ({ className = 'w-48 h-48' }) => (
-  <svg viewBox="0 0 180 180" fill="none" className={className} aria-label="Kode QRIS TitipCerita">
+  <svg viewBox="0 0 180 180" fill="none" className={className} aria-label="Kode QRIS SapaSebaya">
     <rect width="180" height="180" rx="14" fill="#FFFFFF" />
     {/* Top-Left Finder */}
     <rect x="14" y="14" width="42" height="42" rx="4" stroke="#1E2738" strokeWidth="6" />

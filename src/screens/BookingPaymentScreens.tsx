@@ -517,7 +517,7 @@ export const PaymentVAScreen: React.FC<{
             </button>
           </div>
           <p className="text-[12.5px] text-[#4B5668] pb-3.5 border-b border-[#F1F3F8]">
-            Atas nama TitipCerita
+            Atas nama SapaSebaya
           </p>
 
           <div className="flex items-center justify-between pt-3">
@@ -609,7 +609,7 @@ export const PaymentQRISScreen: React.FC<{
 
         {/* QR Card */}
         <div className="bg-white rounded-[26px] p-6 tc-card-shadow flex flex-col items-center text-center mb-5">
-          <span className="text-[16px] font-bold text-[#172030] mb-4">TitipCerita</span>
+          <span className="text-[16px] font-bold text-[#172030] mb-4">SapaSebaya</span>
           <QRCodeGraphic className="w-48 h-48 mb-3" />
           <p className="text-[11px] text-[#525E70] mb-3">
             Kode ilustrasi · bukan untuk transaksi
@@ -626,7 +626,7 @@ export const PaymentQRISScreen: React.FC<{
           Scan, cek, lalu konfirmasi.
         </h3>
         <p className="text-[12.5px] text-[#4B5668] leading-relaxed mb-5">
-          Pastikan penerima TitipCerita dan nominal {formatRupiah(selectedDuration.price)} sebelum
+          Pastikan penerima SapaSebaya dan nominal {formatRupiah(selectedDuration.price)} sebelum
           menyelesaikan pembayaran.
         </p>
 

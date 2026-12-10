@@ -258,7 +258,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
             onClick={() =>
               setInfoModal({
                 title: 'Ketentuan & Kebijakan Privasi',
-                body: 'TitipCerita adalah layanan teman sebaya (peer-companion), bukan layanan psikolog, diagnosis, atau intervensi krisis. Seluruh percakapan sesi bersifat privat.',
+                body: 'SapaSebaya adalah layanan teman sebaya (peer-companion), bukan layanan psikolog, diagnosis, atau intervensi krisis. Seluruh percakapan sesi bersifat privat.',
               })
             }
             className="w-full py-3.5 flex items-center justify-between text-left"
@@ -275,7 +275,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
             onClick={() =>
               setInfoModal({
                 title: 'Pusat bantuan',
-                body: 'Butuh bantuan teknis soal pemesanan atau pembayaran? Hubungi tim TitipCerita melalui bantuan@titipcerita.id setiap hari 08.00–22.00 WIB.',
+                body: 'Butuh bantuan teknis soal pemesanan atau pembayaran? Hubungi tim SapaSebaya melalui bantuan@sapasebaya.id setiap hari 08.00–22.00 WIB.',
               })
             }
             className="w-full py-3.5 flex items-center justify-between text-left"
@@ -312,7 +312,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
         </div>
 
         <p className="text-center text-[11px] text-[#525E70]">
-          TitipCerita v1.0 · Dibuat untuk saling menemani.
+          SapaSebaya v1.0 · Dibuat untuk saling menemani.
         </p>
       </div>
 
@@ -510,7 +510,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
                   setDataModalOpen(false);
                   setInfoModal({
                     title: 'Permintaan salinan data',
-                    body: `Salinan ringkas data akun untuk ${user.email} telah disiapkan sesuai Kebijakan Privasi TitipCerita.`,
+                    body: `Salinan ringkas data akun untuk ${user.email} telah disiapkan sesuai Kebijakan Privasi SapaSebaya.`,
                   });
                 }}
                 className="w-full p-3.5 rounded-2xl bg-[#F5F7FC] text-left text-[13.5px] font-semibold text-[#172030]"

@@ -637,7 +637,7 @@ export const BuddyProfileScreen: React.FC<BuddyProfileScreenProps> = ({
             {reportSent ? (
               <>
                 <p className="text-[13px] text-[#3B4659] mb-4">
-                  Terima kasih sudah menjaga TitipCerita tetap aman. Tim moderator kami akan meninjau
+                  Terima kasih sudah menjaga SapaSebaya tetap aman. Tim moderator kami akan meninjau
                   laporanmu dalam 24 jam.
                 </p>
                 <button
